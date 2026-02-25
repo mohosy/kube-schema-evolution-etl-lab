@@ -1,0 +1,15 @@
+versions:
+  v1:
+    required_fields:
+      - signal_mv
+      - packet_loss_pct
+      - severity
+    optional_fields: []
+  v2:
+    required_fields:
+      - signal_mv
+      - packet_loss_pct
+      - severity
+      - firmware_revision
+      - temperature_c
+    optional_fields: []

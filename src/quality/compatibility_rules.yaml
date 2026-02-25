@@ -1,0 +1,7 @@
+checks:
+  - id: invalid_record_ratio
+    threshold: 0.08
+    hard_fail: true
+  - id: required_field_violation_ratio
+    threshold: 0.10
+    hard_fail: true
